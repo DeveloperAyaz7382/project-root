@@ -1,0 +1,19 @@
+# Job Listing Web App
+
+## Overview
+A full-stack job listing application built with Flask, React, SQLAlchemy, and Selenium.  
+Scrapes actuarial jobs from [Actuary List](https://www.actuarylist.com).
+
+## Features
+- CRUD operations for jobs
+- Filtering & sorting by type, location, tags
+- Responsive React frontend
+- Selenium scraper for seeding database
+
+## Setup
+
+### Backend
+```bash
+cd backend
+pip install -r requirement.txt
+flask run
